@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homemade Carbonara</title>
+  <meta name="description" content="A simple homemade carbonara recipe with a cooking timer and copy-to-clipboard ingredients." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container header">
+    <h1>Homemade Carbonara</h1>
+    <p class="subtitle">A simple Italian classic (no cream needed).</p>
+  </header>
+
+  <main class="container card">
+    <img class="hero" src="carbonara.jpg" alt="Plate of homemade carbonara" />
+
+    <section class="meta" aria-label="Recipe details">
+      <div class="pill"><strong>Time:</strong> 20 min</div>
+      <div class="pill"><strong>Servings:</strong> 2</div>
+      <div class="pill"><strong>Difficulty:</strong> Easy</div>
+    </section>
+
+    <section class="actions" aria-label="Recipe actions">
+    <div class="buttonsRow">
+        <button id="copyBtn" type="button">Copy ingredients</button>
+        <button id="timerBtn" type="button">Start 8-minute timer</button>
+    </div>
+
+    <div class="timerRow" aria-label="Cooking timer">
+        <span class="timerLabel">Timer:</span>
+        <span id="timerDisplay" class="timerDisplay" aria-live="polite">08:00</span>
+    </div>
+
+    <span id="toast" class="toast" role="status" aria-live="polite"></span>
+    </section>
+
+
+    <section>
+      <h2>Ingredients</h2>
+      <ul id="ingredients" class="list">
+        <li>200 g spaghetti</li>
+        <li>120 g guanciale (or pancetta/bacon)</li>
+        <li>2 eggs + 1 yolk</li>
+        <li>50–70 g Pecorino Romano (or Parmesan)</li>
+        <li>Freshly ground black pepper</li>
+        <li>Salt (for pasta water)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Steps</h2>
+      <ol class="steps">
+        <li>Boil salted water and cook spaghetti until al dente. Reserve some pasta water.</li>
+        <li>Fry guanciale/pancetta until crispy. Keep the fat in the pan.</li>
+        <li>Mix eggs, yolk, cheese, and plenty of black pepper in a bowl.</li>
+        <li>Turn off the heat. Add drained pasta to the pan, toss in the fat.</li>
+        <li>Add egg-cheese mix and stir quickly. Add a splash of pasta water if needed.</li>
+        <li>Serve immediately with extra cheese and pepper.</li>
+      </ol>
+    </section>
+
+    <footer class="footer">
+      Built with HTML/CSS/JS and AI-assisted prompting. Deployed on GitHub Pages.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
